@@ -8,6 +8,13 @@ Changes not yet released.
 
 ---
 
+## 2026-12-01
+
+- **Development Watch:** Rewrote the North Central project page and its news-card summary in NENA's own words. The page keeps the site, the master plan's published program, city file numbers, studies, and the June 3, 2021 town hall record, and drops the developer's promotional copy.
+- **Development Watch:** Removed the Cloverleaf project page and its rendering. `/development/cloverleaf` redirects to `/development`.
+
+---
+
 ## 2026-11-23
 
 - **Development Watch:** Added a City of Bozeman photo as the hero and card thumbnail for the Aspen Street pedestrian bridge (`src/content/development/aspen-street-pedestrian-bridge.md`).
