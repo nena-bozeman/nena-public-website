@@ -34,7 +34,7 @@ import {
 import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { resolveGeminiModel } from './lib/gemini-summary.mjs';
 import { extractCampaignEvents } from './lib/mailchimp-campaign-events.mjs';
 import {

@@ -5,7 +5,7 @@
  * front matter itself. A missing API key or a bad reply leaves the bare stub.
  */
 
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import TurndownService from 'turndown';
 import {
   GEMINI_API_KEY_ENV,

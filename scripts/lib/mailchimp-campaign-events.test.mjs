@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { classifyExtractedEvents, extractCampaignEvents } from './mailchimp-campaign-events.mjs';
 
 const SOURCE = 'Join neighbors Thursday, August 6, 4:30 p.m. at 702 E. Peach. RSVP at https://partiful.com/e/potluck';

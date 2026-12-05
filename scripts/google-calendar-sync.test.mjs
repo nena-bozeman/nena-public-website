@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import {
   CANCELLED_PREFIX,
   CALENDAR_SYNC_ALLOW_ENV,
@@ -103,7 +103,7 @@ test('normalizeDateTime keeps js-yaml Date timestamps as wall clock digits', () 
   const { startDate, endDate } = yaml.load(`---
 startDate: 2026-06-19T15:00:00
 endDate: 2026-06-19T20:00:00
-`);
+`, { schema: yaml.CORE_SCHEMA.withTags(yaml.timestampTag) });
   assert.ok(startDate instanceof Date);
   assert.deepEqual(normalizeDateTime(startDate), {
     dateTime: '2026-06-19T15:00:00',
@@ -119,7 +119,7 @@ test('buildGoogleCalendarEvent maps unquoted YAML datetimes to Bozeman wall cloc
   const { startDate, endDate } = yaml.load(`---
 startDate: 2026-06-19T15:00:00
 endDate: 2026-06-19T20:00:00
-`);
+`, { schema: yaml.CORE_SCHEMA.withTags(yaml.timestampTag) });
   const payload = buildGoogleCalendarEvent(
     sampleEvent({
       slug: '2026-06-19-tinworks-art-exhibition-opening-and-juneteenth-celebration',
