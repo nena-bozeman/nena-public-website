@@ -47,6 +47,9 @@
 /ne-business-directory /places 301
 /businesses/archive /businesses/past 301
 /development/past /development 301
+# Cloverleaf project page removed. Old links go to Development Watch.
+/development/cloverleaf /development 301
+/development/cloverleaf/ /development 301
 /events-calendar /events 301
 /upcoming-events /events 301
 /events/be-red-cross-ready-class /events/2026-06-11-be-red-cross-ready-class 301

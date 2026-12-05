@@ -1,7 +1,10 @@
 ---
 title: The North Central Master Plan
 date: '2021-04-23'
-summary: View the North Central Master Plan and get more information about this upcoming project in the neighborhood.
+summary: >-
+  HomeBase Partners' April 2021 introduction of a master plan for about 5 acres north of Main Street,
+  bounded by Villard, Grand, Lamme, and Tracy, with residential, office, retail, restaurant, and hotel
+  uses. The post reprints the developer's text.
 featured: false
 tags: []
 legacySource: pyro-cms
@@ -13,7 +16,7 @@ developments:
   - north-central-development
 ---
 
-View the North Central Master Plan and get more information about this upcoming project in the neighborhood. 
+This April 23, 2021 post shares HomeBase Partners' introduction of its North Central master plan for about 5 acres north of Main Street, bounded by Villard, Grand, Lamme, and Tracy. The description that follows is the developer's. 
 
 * * *
 
