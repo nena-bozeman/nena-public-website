@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import {
   completeGeminiSummary,
   DEFAULT_GEMINI_MODEL,

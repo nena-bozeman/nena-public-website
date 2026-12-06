@@ -17,7 +17,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { google } from 'googleapis';
 import {
   NENA_EXTENDED,
@@ -60,7 +60,7 @@ function loadLocalEvents() {
       throw new Error(`Missing frontmatter in ${filePath}`);
     }
 
-    const data = yaml.load(match[1]);
+    const data = yaml.load(match[1], { schema: yaml.CORE_SCHEMA.withTags(yaml.timestampTag) });
     if (!data || typeof data !== 'object') {
       throw new Error(`Invalid frontmatter in ${filePath}`);
     }
