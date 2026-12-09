@@ -6,6 +6,8 @@ featured: false
 draft: false
 tags: []
 topics: []
+events:
+  - 2026-12-09-northside-stroll
 mailchimpArchiveUrl: https://mailchi.mp/e823bd7b72b5/tonight-4-8p-northside-stroll
 ---
 
@@ -20,4 +22,4 @@ Our neighborhood businesses are opening their doors **tonight** from **4-8p**. E
 - **6:40–7:15 PM**, Bon Ton
 - **7:15–8:00 PM**, [Wild Crumb](https://northsidebozeman.com/places/wild-crumb/) / [Wildlands](https://northsidebozeman.com/places/wildlands/)
 
-Find more details at [northsidebozeman.com](https://northsidebozeman.com).
+Find more details at [northsidebozeman.com](https://northsidebozeman.com) and on the [Northside Stroll](/events/2026-12-09-northside-stroll) page.
