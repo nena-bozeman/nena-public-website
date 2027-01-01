@@ -46,7 +46,7 @@
     "@astrojs/markdown-remark": "^7.3.6",
     "@astrojs/check": "^0.9.9",
     "@tailwindcss/typography": "^0.5.20",
-    "googleapis": "^173.0.0",
+    "googleapis": "^191.0.0",
     "js-yaml": "^5.5.0",
     "mysql2": "^3.22.5",
     "pagefind": "^1.6.0",
