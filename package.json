@@ -50,7 +50,7 @@
     "js-yaml": "^5.5.0",
     "mysql2": "^3.22.5",
     "pagefind": "^1.6.0",
-    "turndown": "^7.2.4",
+    "turndown": "^7.2.5",
     "typescript": "^6.0.3",
     "wrangler": "^4.98.0"
   },
